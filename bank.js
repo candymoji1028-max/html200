@@ -11,6 +11,17 @@ while (true) {
     'B = View Balance\n' +
     'Q = Quit'
   );
+
+  //If prompt returns null when page load, skip the invalid message
+  if (choice === null) {
+    continue;
+  }
+
+  //If user enters empty input or space, show invalid message
+  if (choice.trim() === "") {
+    alert('Invalid option. Please enter one of these options: W, D, B, or Q');
+    continue;
+  }
   
   switch (choice) {
     //Withdraw
